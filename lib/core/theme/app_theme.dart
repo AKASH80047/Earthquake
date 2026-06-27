@@ -40,7 +40,7 @@ class AppTheme {
         surface: Color(0xFF1A1F26),
         background: darkBg,
       ),
-      cardTheme: CardTheme(
+      cardTheme: CardThemeData(
         color: const Color(0xFF1E252D),
         elevation: 0,
         shape: RoundedRectangleBorder(
@@ -79,7 +79,7 @@ class AppTheme {
         surface: Colors.white,
         background: lightBg,
       ),
-      cardTheme: CardTheme(
+      cardTheme: CardThemeData(
         color: Colors.white,
         elevation: 2,
         shadowColor: Colors.black.withOpacity(0.05),
